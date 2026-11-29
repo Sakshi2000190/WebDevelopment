@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1{
+    /* background-color: aqua; */
+    text-align: center;
+    margin: 20px;
+}
+
+body{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box{
+   background-color: white;
+   height: 400px;
+   width: 600px;
+  padding: 60px;
+}
